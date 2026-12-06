@@ -691,8 +691,17 @@ const DICTIONARY = {
   "episode": "사건, 에피소드",
 };
 
-// 기본 뉴스 데이터 (2026-11-27 최신순)
+// 기본 뉴스 데이터 (2026-12-07 최신순)
 const DEFAULT_NEWS = [
+  {
+    date: "2026-12-07",
+    field: "사회/노동",
+    headline: "Women downplaying their work experience to land a job",
+    headlineKr: "일자리 얻으려 경력 20년을 지운다… 중년 여성들의 구직 현실",
+    youtubeUrl: "https://youtu.be/p-aLwispH3E?si=oVz1tkXz3E-JND-_",
+    body: "Women downplaying their work experience to land a job. ! I'm 52 and I can't get a job and the money's running out and I'm frightened. ! The London-based mom sharing her relentless search for a job on social media. ! Having sent out a gazillion CVs, I convinced myself that I had become unemployable. ! Stacy says a friend gave her the advice to take 20 years of experience off her resume to look more attractive to employers. ! You were literally chopping up your resume to try to appear younger in job applications. ! Yes, this is the well-documented advice given to midlife. ! Reduce yourself to seven years of experience. ! Take off your university dates. ! Don't mention your age. ! Maybe change your surname. ! 52-year-old Jodie Carpass in Florida says she's been ghosted by hundreds of companies after applying for jobs. ! She struggled to find steady work after immigrating to the US 5 years ago from South Africa, where she left behind a successful PR company. ! One of the best ways you can get yourself to the top of the stack is through connections and through networking. ! Networking in person seemed to turn the tide for Jodie, who joined her local chamber of commerce and attends their events. ! Laura says that a lot of those skills though do translate across sectors. ! So, broaden out that job search, and it's never too late to get a short-term credential in places where you do see those jobs are growing.",
+    krSummary: "일자리를 얻으려고 자신의 경력을 오히려 낮춰 말하는 중년 여성들의 현실이 화제가 됐습니다. 런던에 사는 52세 엄마 스테이시는 수없이 많은 이력서를 보내고도 스스로가 '고용될 수 없는 사람'이 됐다고 느꼈고, 친구로부터 이력서에서 경력 20년을 빼고 대학 재학 연도·나이·성(姓)까지 바꾸라는 조언을 들었다고 전했습니다. 플로리다의 52세 조디 카파스도 수백 개 기업에 지원했지만 연락 한 번 받지 못했는데, 직접 만나는 네트워킹과 지역 상공회의소 활동이 상황을 뒤집는 계기가 됐습니다. 방송은 경력이 업종을 넘어 통할 수 있으니 구직 범위를 넓히고, 일자리가 늘고 있는 분야에서 단기 자격증에 도전하는 데는 결코 늦지 않았다고 조언합니다."
+  },
   {
     date: "2026-11-27",
     field: "건강/의학",
@@ -831,6 +840,24 @@ DEFAULT_NEWS.forEach(dn => {
 newsList.sort((a, b) => b.date.localeCompare(a.date));
 
 const DEFAULT_VOCAB = [
+  { word: "downplay", def: "[동] (중요성을) 낮춰 말하다, 축소하다 · /ˌdaʊnˈpleɪ/ — 예: Women downplaying their work experience to land a job.", date: "2026-12-07", src: "중년 여성 구직 현실 기사" },
+  { word: "land a job", def: "[구] 일자리를 얻다 · /lænd ə dʒɑːb/ — 예: Women downplaying their work experience to land a job.", date: "2026-12-07", src: "중년 여성 구직 현실 기사" },
+  { word: "relentless", def: "[형] 끊임없는, 집요한 · /rɪˈlentləs/ — 예: The London-based mom sharing her relentless search for a job on social media.", date: "2026-12-07", src: "중년 여성 구직 현실 기사" },
+  { word: "gazillion", def: "[명] (구어) 엄청나게 많은 수 · /ɡəˈzɪljən/ — 예: Having sent out a gazillion CVs, I convinced myself that I had become unemployable.", date: "2026-12-07", src: "중년 여성 구직 현실 기사" },
+  { word: "CV", def: "[명] 이력서(커리큘럼 바이테) · /ˌsiː ˈviː/ — 예: Having sent out a gazillion CVs.", date: "2026-12-07", src: "중년 여성 구직 현실 기사" },
+  { word: "unemployable", def: "[형] 고용하기 어려운, 취업이 안 되는 · /ˌʌnɪmˈplɔɪəbl/ — 예: I convinced myself that I had become unemployable.", date: "2026-12-07", src: "중년 여성 구직 현실 기사" },
+  { word: "resume", def: "[명] 이력서 · /ˈrezəmeɪ/ — 예: to take 20 years of experience off her resume.", date: "2026-12-07", src: "중년 여성 구직 현실 기사" },
+  { word: "chop up", def: "[구] 잘게 자르다, 토막 내다 · /tʃɑːp ʌp/ — 예: You were literally chopping up your resume to try to appear younger.", date: "2026-12-07", src: "중년 여성 구직 현실 기사" },
+  { word: "well-documented", def: "[형] 잘 문서화된, 널리 알려진 · /ˌwel ˈdɑːkjumentɪd/ — 예: Yes, this is the well-documented advice given to midlife.", date: "2026-12-07", src: "중년 여성 구직 현실 기사" },
+  { word: "midlife", def: "[명] 중년기 · /ˈmɪdlaɪf/ — 예: This is the well-documented advice given to midlife.", date: "2026-12-07", src: "중년 여성 구직 현실 기사" },
+  { word: "reduce A to B", def: "[구] A를 B로 줄이다 · /rɪˈduːs tə/ — 예: Reduce yourself to seven years of experience.", date: "2026-12-07", src: "중년 여성 구직 현실 기사" },
+  { word: "surname", def: "[명] 성(姓) · /ˈsɜːrneɪm/ — 예: Maybe change your surname.", date: "2026-12-07", src: "중년 여성 구직 현실 기사" },
+  { word: "be ghosted", def: "[구] (연락이) 끊기다, 유령 취급당하다 · /biː ˈɡoʊstɪd/ — 예: she's been ghosted by hundreds of companies after applying for jobs.", date: "2026-12-07", src: "중년 여성 구직 현실 기사" },
+  { word: "steady work", def: "[명] 안정적인 일자리 · /ˈstedi wɜːrk/ — 예: She struggled to find steady work after immigrating to the US.", date: "2026-12-07", src: "중년 여성 구직 현실 기사" },
+  { word: "leave behind", def: "[구] (뒤에) 남겨두고 오다 · /liːv bɪˈhaɪnd/ — 예: where she left behind a successful PR company.", date: "2026-12-07", src: "중년 여성 구직 현실 기사" },
+  { word: "networking", def: "[명] 인맥 쌓기, 네트워킹 · /ˈnetwɜːrkɪŋ/ — 예: through connections and through networking.", date: "2026-12-07", src: "중년 여성 구직 현실 기사" },
+  { word: "turn the tide", def: "[구] 형세를 뒤집다 · /tɜːrn ðə taɪd/ — 예: Networking in person seemed to turn the tide for Jodie.", date: "2026-12-07", src: "중년 여성 구직 현실 기사" },
+  { word: "credential", def: "[명] 자격증, 자격 요건 · /krəˈdenʃl/ — 예: it's never too late to get a short-term credential.", date: "2026-12-07", src: "중년 여성 구직 현실 기사" },
   { word: "alarming", def: "[형] 놀라게 하는, 우려스러운 · /əˈlɑːrmɪŋ/ — 예: Tonight, an alarming side effect possibly linked to GLP-1s.", date: "2026-11-27", src: "GLP-1 시력 상실 부작용 기사" },
   { word: "be linked to", def: "[구] ~와 관련이 있다 · /biː lɪŋkt tə/ — 예: an alarming side effect possibly linked to GLP-1s.", date: "2026-11-27", src: "GLP-1 시력 상실 부작용 기사" },
   { word: "irreversible", def: "[형] 되돌릴 수 없는 · /ˌɪrɪˈvɜːrsəbl/ — 예: A sudden and possibly irreversible eye condition.", date: "2026-11-27", src: "GLP-1 시력 상실 부작용 기사" },
@@ -1014,7 +1041,7 @@ DEFAULT_VOCAB.forEach(dv => {
   }
 });
 
-let currentOpenDate = "2026-11-27";
+let currentOpenDate = "2026-12-07";
 
 function saveStorage() {
   localStorage.setItem('news_study_list', JSON.stringify(newsList));
