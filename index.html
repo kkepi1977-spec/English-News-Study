@@ -691,8 +691,17 @@ const DICTIONARY = {
   "episode": "사건, 에피소드",
 };
 
-// 기본 뉴스 데이터 (2026-12-07 최신순)
+// 기본 뉴스 데이터 (2026-12-08 최신순)
 const DEFAULT_NEWS = [
+  {
+    date: "2026-12-08",
+    field: "경제/인물",
+    headline: "Warren Buffett, Legendary Billionaire Investor, Dies at 96",
+    headlineKr: "'오마하의 현인' 워런 버핏 별세… 향년 96세, 검소함과 나눔의 유산 남겨",
+    youtubeUrl: "https://youtu.be/yr6a4BkMab4",
+    body: "Warren Buffett was one of the richest men in the world, a billionaire known for his Midwestern charm and modest lifestyle, living in the same house he bought in 1958 for just $30,000 while building a sprawling business empire in his hometown of Omaha, Nebraska. ! For over 60 years, I've been able to tap dance to work just as I'm doing what I love doing. ! And in 1956, Buffett and his longtime friend and business partner Charlie Munger created Berkshire Hathaway, turning a declining textile mill into a global investment firm that eventually bought and managed companies across all industries, including Coca-Cola and American Express. ! Buffett was nicknamed the Oracle of Omaha for his seemingly prophetic eye for investments. ! Rule number one, never lose money. ! Rule number two, never forget rule number one. ! Despite becoming one of the richest men on the planet, Buffett remained famously frugal, often joking about his wealth. ! Do you engage in any luxuries at all? ! Is there any tiny little thing? ! Dairy Queen. ! Buffett is also being remembered this morning for his generosity, donating tens of billions of dollars during his lifetime and helping to create the Giving Pledge with Bill and Melinda Gates. ! The money does me no good at all. ! It can have enormous utility to people around the world. ! Buffett's guidance, humor, and steady presence shaped our lives in ways that extend far beyond his public accomplishments. ! Choose your heroes very carefully and then emulate them. ! You will never be perfect. ! You can always be better.",
+    krSummary: "'오마하의 현인'으로 불린 전설적인 억만장자 투자자 워런 버핏이 96세를 일기로 세상을 떠났습니다. 그는 세계에서 가장 부유한 사람 중 한 명이었지만 1958년 3만 달러에 산 오마하의 집에 계속 살았고, 1956년 찰리 멍거와 버크셔 해서웨이를 세워 쇠퇴하던 방직 공장을 코카콜라·아메리칸 익스프레스 같은 기업을 거느린 글로벌 투자 회사로 키웠습니다. '절대 돈을 잃지 마라, 첫 번째 규칙을 잊지 마라'는 원칙과 예언자 같은 투자 안목으로 '오마하의 현인'이라 불렸고, 부유해져서도 검소하게 살며 사치라고는 데어리 퀸 아이스크림 하나뿐이라고 농담했습니다. 그는 생전에 수백억 달러를 기부하고 빌·멜린다 게이츠와 '기부 서약'을 만드는 데 힘을 보탰으며, '그 돈은 제게 쓸모가 없지만 세상 사람들에게는 엄청난 쓸모가 될 수 있다'고 말했습니다. 방송은 '영웅은 신중하게 골라 본받으라'는 그의 말과 함께 '완벽할 수는 없어도 언제든 더 나아질 수 있다'는 유산을 전했습니다."
+  },
   {
     date: "2026-12-07",
     field: "사회/노동",
@@ -840,6 +849,24 @@ DEFAULT_NEWS.forEach(dn => {
 newsList.sort((a, b) => b.date.localeCompare(a.date));
 
 const DEFAULT_VOCAB = [
+  { word: "billionaire", def: "[명] 억만장자 · /ˌbɪljəˈner/ — 예: a billionaire known for his Midwestern charm and modest lifestyle.", date: "2026-12-08", src: "워런 버핏 별세 기사" },
+  { word: "modest", def: "[형] 소박한, 검소한 · /ˈmɑːdɪst/ — 예: known for his Midwestern charm and modest lifestyle.", date: "2026-12-08", src: "워런 버핏 별세 기사" },
+  { word: "sprawling", def: "[형] 넓게 뻗은, 거대하게 펼쳐진 · /ˈsprɔːlɪŋ/ — 예: while building a sprawling business empire in his hometown of Omaha, Nebraska.", date: "2026-12-08", src: "워런 버핏 별세 기사" },
+  { word: "empire", def: "[명] 제국, (거대한) 사업 제국 · /ˈempaɪər/ — 예: building a sprawling business empire.", date: "2026-12-08", src: "워런 버핏 별세 기사" },
+  { word: "textile mill", def: "[명] 방직 공장 · /ˈtekstaɪl mɪl/ — 예: turning a declining textile mill into a global investment firm.", date: "2026-12-08", src: "워런 버핏 별세 기사" },
+  { word: "investment firm", def: "[명] 투자 회사 · /ɪnˈvestmənt fɜːrm/ — 예: a global investment firm that bought and managed companies across all industries.", date: "2026-12-08", src: "워런 버핏 별세 기사" },
+  { word: "nickname", def: "[동] ~라는 별명을 붙이다 · /ˈnɪkneɪm/ — 예: Buffett was nicknamed the Oracle of Omaha.", date: "2026-12-08", src: "워런 버핏 별세 기사" },
+  { word: "the Oracle of Omaha", def: "[명] '오마하의 현인'(워런 버핏의 별칭) · /ði ˈɔːrəkl əv ˈoʊməhɑː/ — 예: Buffett was nicknamed the Oracle of Omaha.", date: "2026-12-08", src: "워런 버핏 별세 기사" },
+  { word: "seemingly", def: "[부] 겉보기에는, 외견상 · /ˈsiːmɪŋli/ — 예: for his seemingly prophetic eye for investments.", date: "2026-12-08", src: "워런 버핏 별세 기사" },
+  { word: "prophetic", def: "[형] 예언적인, 앞을 내다보는 · /prəˈfetɪk/ — 예: his seemingly prophetic eye for investments.", date: "2026-12-08", src: "워런 버핏 별세 기사" },
+  { word: "tap dance to work", def: "[구] 신나서 춤추듯 출근하다 · /tæp dæns tə wɜːrk/ — 예: For over 60 years, I've been able to tap dance to work.", date: "2026-12-08", src: "워런 버핏 별세 기사" },
+  { word: "frugal", def: "[형] 검소한, 알뜰한 · /ˈfruːɡl/ — 예: Buffett remained famously frugal, often joking about his wealth.", date: "2026-12-08", src: "워런 버핏 별세 기사" },
+  { word: "engage in", def: "[구] (활동·취미를) 즐기다, 하다 · /ɪnˈɡeɪdʒ ɪn/ — 예: Do you engage in any luxuries at all?", date: "2026-12-08", src: "워런 버핏 별세 기사" },
+  { word: "accomplishment", def: "[명] 업적, 성과 · /əˈkɑːmplɪʃmənt/ — 예: in ways that extend far beyond his public accomplishments.", date: "2026-12-08", src: "워런 버핏 별세 기사" },
+  { word: "generosity", def: "[명] 너그러움, 관대함 · /ˌdʒenəˈrɑːsəti/ — 예: Buffett is also being remembered this morning for his generosity.", date: "2026-12-08", src: "워런 버핏 별세 기사" },
+  { word: "the Giving Pledge", def: "[명] '기부 서약'(부호들이 재산을 기부하겠다고 약속하는 캠페인) · /ðə ˈɡɪvɪŋ pledʒ/ — 예: helping to create the Giving Pledge with Bill and Melinda Gates.", date: "2026-12-08", src: "워런 버핏 별세 기사" },
+  { word: "utility", def: "[명] 유용성, 쓸모 · /juːˈtɪləti/ — 예: It can have enormous utility to people around the world.", date: "2026-12-08", src: "워런 버핏 별세 기사" },
+  { word: "emulate", def: "[동] 본받다, 모범으로 삼다 · /ˈemjuleɪt/ — 예: Choose your heroes very carefully and then emulate them.", date: "2026-12-08", src: "워런 버핏 별세 기사" },
   { word: "downplay", def: "[동] (중요성을) 낮춰 말하다, 축소하다 · /ˌdaʊnˈpleɪ/ — 예: Women downplaying their work experience to land a job.", date: "2026-12-07", src: "중년 여성 구직 현실 기사" },
   { word: "land a job", def: "[구] 일자리를 얻다 · /lænd ə dʒɑːb/ — 예: Women downplaying their work experience to land a job.", date: "2026-12-07", src: "중년 여성 구직 현실 기사" },
   { word: "relentless", def: "[형] 끊임없는, 집요한 · /rɪˈlentləs/ — 예: The London-based mom sharing her relentless search for a job on social media.", date: "2026-12-07", src: "중년 여성 구직 현실 기사" },
@@ -1041,7 +1068,7 @@ DEFAULT_VOCAB.forEach(dv => {
   }
 });
 
-let currentOpenDate = "2026-12-07";
+let currentOpenDate = "2026-12-08";
 
 function saveStorage() {
   localStorage.setItem('news_study_list', JSON.stringify(newsList));
