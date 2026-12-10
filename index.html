@@ -319,6 +319,62 @@
 <script>
 // 기본 사전 데이터베이스 (주요 단어 자동 매핑)
 const DICTIONARY = {
+  "crowd": "인파, 군중 (quite a crowd: 꽤 많은 인파)",
+  "east": "동쪽 (East End: 이스트엔드, 도시 동부 지역)",
+  "hundreds": "수백 명 (hundreds of people: 수백 명의 사람들)",
+  "queuing": "줄을 서는 (queue: 줄을 서다)",
+  "chance": "기회 (a chance to work: 일할 기회)",
+  "costco": "코스트코 (미국·캐나다의 창고형 할인점)",
+  "inside": "안으로, 내부에",
+  "interview": "면접 (job interview: 채용 면접)",
+  "sound": "~하게 들리다 (sound like: ~인 것 같다)",
+  "turnout": "참석자 수, 모인 인원",
+  "surprised": "놀란 (be surprised by: ~에 놀라다)",
+  "organizers": "주최자들 (organizer: 주최자)",
+  "lineup": "줄, 대기 행렬",
+  "center": "센터, 회관 (community center: 커뮤니티 센터)",
+  "serbian": "세르비아의 (Serbian Center: 세르비안 센터)",
+  "wednesday": "수요일",
+  "hoping": "바라며 (hope: 바라다)",
+  "job": "일자리, 직장",
+  "hope": "바라다, 희망하다",
+  "cuz": "왜냐하면 (because의 구어체)",
+  "yearold": "~살의 (24-year-old: 24살의)",
+  "applied": "지원했다 (apply for: ~에 지원하다)",
+  "every": "모든, 하나하나의",
+  "position": "직무, 자리 (every position: 모든 직무)",
+  "room": "여지, 공간 (room to advance: 승진할 여지)",
+  "through": "~을 통과하여 (get through: 통과하다)",
+  "door": "문 (through the door: 문 안으로)",
+  "advertised": "공고했다 (advertise: 광고하다, 공고하다)",
+  "jobs": "일자리들 (job: 일자리)",
+  "location": "위치, 지점 (new East Windsor location: 새 이스트윈저 지점)",
+  "estimate": "추산하다, 어림잡다",
+  "turned": "돌렸다, 바뀌었다 (turn out: 참석하다 / turn away: 돌려보내다)",
+  "fair": "박람회, 장터 (job fair: 채용 박람회)",
+  "august": "8월",
+  "unemployment": "실업 (unemployment rate: 실업률)",
+  "edged": "소폭 움직였다 (edge down: 소폭 하락하다)",
+  "nationally": "전국적으로, 전국 기준으로",
+  "pick": "집다, 골라 뽑다 (pick back up: 다시 살아나다)",
+  "opportunities": "기회들 (opportunity: 기회)",
+  "brings": "불러 모은다, 데려온다 (bring people out: 사람들을 불러 모으다)",
+  "scheduled": "예정된 (be scheduled to: ~할 예정이다)",
+  "open": "문을 열다, 개점하다",
+  "november": "11월",
+  "couple": "두어 명, 몇 사람 (a couple: 두 사람, 몇 명)",
+  "unfortunately": "안타깝게도, 불행히도",
+  "reported": "전했다, 보도했다 (report: 전하다)",
+  "once": "일단 ~하자, 한 번 (~하면)",
+  "imagine": "상상하다 (can't imagine: 상상도 못 하다)",
+  "having": "가진, 지닌 (have: 가지다)",
+  "reference": "추천인, 신원 보증",
+  "references": "추천인들 (reference: 추천인)",
+  "bring": "가져오다, 챙겨 오다",
+  "okay": "좋아요, 알겠습니다",
+  "best": "최고의 (best of luck: 행운을 빌어요)",
+  "luck": "행운",
+  "everyone": "모두, 모든 사람",
   "americans": "미국인들 (American: 미국인)",
   "year": "해, 연도 (last year: 지난해)",
   "showed": "보여줬다 (show의 과거형: 보여주다, 나타내다)",
@@ -855,8 +911,17 @@ const DICTIONARY = {
   "chipotle": "치폴레 (미국 멕시코식 패스트캐주얼 체인)",
 };
 
-// 기본 뉴스 데이터 (2026-12-10 최신순)
+// 기본 뉴스 데이터 (2026-12-11 최신순)
 const DEFAULT_NEWS = [
+  {
+    date: "2026-12-11",
+    field: "경제/노동",
+    headline: "Hundreds wait for possible job at Costco",
+    headlineKr: "코스트코 새 매장 채용에 1,000명 몰려… \"몇 시간 줄 서서 겨우 면접\"",
+    youtubeUrl: "https://youtu.be/g2fjqSwuc5Y",
+    body: "Quite a crowd on Windsor's East End this morning with hundreds of people queuing for a chance to work at Windsor's new Costco. ! Many spending hours in line just to get inside for an interview. ! It really does sound like the turnout surprised even the organizers. ! Yeah, organizers say they were expecting a lineup, but they were surprised by just how many people showed up outside Windsor Serbian Center. ! People lined up for hours Wednesday hoping for a job at Costco. ! I got up at like 6:00 a.m. and I'm still at the end of the line. ! So, I really hope that I get seen today cuz I really need a job. ! 24-year-old Alyssa Palon says she applied for every position hoping to find work with room to advance. ! But first, she has to get through that line and through the door. ! Costco advertised more than 200 jobs for its new East Windsor location. ! Officials estimate at least 1,000 people turned out to Wednesday's job fair. ! In August, the Windsor area's unemployment rate edged down to 7 and a half% compared with 6.4 nationally. ! It's starting to pick back up and uh opportunities like the new Costco, I think, are going to be part of that. ! He says the turnout exceeded expectations. ! I think the name, the Costco name really brings people out. ! The new East Windsor Costco is scheduled to open November 20th. ! A couple unfortunately reported getting turned away once they got in after all those hours of waiting. ! I can't imagine waiting in line for that long and then being turned away for not having a reference. ! So, bring your references if you're heading. ! Okay. Best of luck to everyone out there.",
+    krSummary: "캐나다 온타리오주 윈저에 새로 문을 여는 코스트코 매장의 채용 박람회에 수백 명이 몰렸습니다. 수요일 아침 윈저 이스트엔드의 세르비안 센터 밖에는 코스트코에서 일할 기회를 얻으려는 사람들이 몇 시간씩 줄을 섰고, 주최 측도 예상을 훨씬 뛰어넘은 인파에 놀랐다고 합니다. 코스트코는 새 이스트윈저 매장을 위해 200개가 넘는 일자리를 공고했고, 당국은 채용 박람회에 최소 1,000명이 나온 것으로 추산합니다. 24살 앨리사 팔론은 승진할 여지가 있는 일자리를 찾아 모든 직무에 지원했다고 말했지만, 우선 긴 줄을 뚫고 문 안으로 들어가야 합니다. 지난 8월 윈저 지역 실업률은 7.5%로 전국 평균 6.4%보다 높았지만 지역 경제가 다시 살아나고 있다는 진단이 나왔고, 안타깝게도 일부 지원자는 오랜 대기 끝에 들어갔다가 추천인(reference)이 없어 발길을 돌려야 했습니다. 방송은 새 매장이 11월 20일 문을 연다며, 지원자들에게 추천인 명단을 챙기라고 조언했습니다."
+  },
   {
     date: "2026-12-10",
     field: "경제/외식",
@@ -1031,6 +1096,26 @@ DEFAULT_NEWS.forEach(dn => {
 newsList.sort((a, b) => b.date.localeCompare(a.date));
 
 const DEFAULT_VOCAB = [
+  { word: "Queue", def: "[동] 줄을 서다, 대기하다 · /kjuː/ — 예: hundreds of people queuing for a chance to work at Windsor's new Costco.", date: "2026-12-11", src: "코스트코 채용박람회 기사" },
+  { word: "Turnout", def: "[명] 참석자 수, 모인 인원 · /ˈtɜːrnaʊt/ — 예: the turnout surprised even the organizers.", date: "2026-12-11", src: "코스트코 채용박람회 기사" },
+  { word: "Organizer", def: "[명] 주최자, 주관 측 · /ˈɔːrɡənaɪzər/ — 예: organizers say they were expecting a lineup.", date: "2026-12-11", src: "코스트코 채용박람회 기사" },
+  { word: "Lineup", def: "[명] 줄, 대기 행렬 · /ˈlaɪnʌp/ — 예: they were expecting a lineup.", date: "2026-12-11", src: "코스트코 채용박람회 기사" },
+  { word: "Show up", def: "[구] 나타나다, (행사에) 오다 · /ʃoʊ ʌp/ — 예: how many people showed up outside Windsor Serbian Center.", date: "2026-12-11", src: "코스트코 채용박람회 기사" },
+  { word: "Get seen", def: "[구] (면접 등을) 보게 되다, 상대의 눈에 들다 · /ɡet siːn/ — 예: I really hope that I get seen today.", date: "2026-12-11", src: "코스트코 채용박람회 기사" },
+  { word: "Apply for", def: "[구] ~에 지원하다 · /əˈplaɪ fɔːr/ — 예: she applied for every position.", date: "2026-12-11", src: "코스트코 채용박람회 기사" },
+  { word: "Position", def: "[명] 직무, 자리 · /pəˈzɪʃn/ — 예: she applied for every position.", date: "2026-12-11", src: "코스트코 채용박람회 기사" },
+  { word: "Room to advance", def: "[구] 승진할 여지, 발전할 공간 · /ruːm tu ədˈvæns/ — 예: hoping to find work with room to advance.", date: "2026-12-11", src: "코스트코 채용박람회 기사" },
+  { word: "Get through", def: "[구] (줄·문 등을) 통과하다, 뚫고 나가다 · /ɡet θruː/ — 예: she has to get through that line and through the door.", date: "2026-12-11", src: "코스트코 채용박람회 기사" },
+  { word: "Advertise", def: "[동] 공고하다, 광고하다 · /ˈædvərtaɪz/ — 예: Costco advertised more than 200 jobs.", date: "2026-12-11", src: "코스트코 채용박람회 기사" },
+  { word: "Estimate", def: "[동] 추산하다, 어림잡다 · /ˈestɪmeɪt/ — 예: Officials estimate at least 1,000 people turned out.", date: "2026-12-11", src: "코스트코 채용박람회 기사" },
+  { word: "Turn out", def: "[구] (행사에) 나오다, 참석하다 · /tɜːrn aʊt/ — 예: 1,000 people turned out to Wednesday's job fair.", date: "2026-12-11", src: "코스트코 채용박람회 기사" },
+  { word: "Unemployment rate", def: "[구] 실업률 · /ˌʌnɪmˈplɔɪmənt reɪt/ — 예: the Windsor area's unemployment rate edged down to 7 and a half%.", date: "2026-12-11", src: "코스트코 채용박람회 기사" },
+  { word: "Edge down", def: "[구] 소폭 하락하다 · /edʒ daʊn/ — 예: the unemployment rate edged down to 7 and a half%.", date: "2026-12-11", src: "코스트코 채용박람회 기사" },
+  { word: "Pick back up", def: "[구] 다시 살아나다, 회복하다 · /pɪk bæk ʌp/ — 예: It's starting to pick back up.", date: "2026-12-11", src: "코스트코 채용박람회 기사" },
+  { word: "Exceed expectations", def: "[구] 예상을 뛰어넘다 · /ɪkˈsiːd ˌekspekˈteɪʃnz/ — 예: He says the turnout exceeded expectations.", date: "2026-12-11", src: "코스트코 채용박람회 기사" },
+  { word: "Get turned away", def: "[구] 발길을 돌려야 하다, 입장을 거절당하다 · /ɡet tɜːrnd əˈweɪ/ — 예: a couple reported getting turned away once they got in.", date: "2026-12-11", src: "코스트코 채용박람회 기사" },
+  { word: "Reference", def: "[명] 추천인, 신원 보증 · /ˈrefrəns/ — 예: being turned away for not having a reference.", date: "2026-12-11", src: "코스트코 채용박람회 기사" },
+  { word: "Best of luck", def: "[구] 행운을 빌다 · /best əv lʌk/ — 예: Best of luck to everyone out there.", date: "2026-12-11", src: "코스트코 채용박람회 기사" },
   { word: "Set up shop", def: "[구] 가게를 열다, 자리를 잡다 · /set ʌp ʃɑːp/ — 예: The burrito maker has set up shop in Seoul.", date: "2026-12-10", src: "치폴레 서울 개점 기사" },
   { word: "Bustling", def: "[형] 활기찬, 북적이는 · /ˈbʌslɪŋ/ — 예: joining a bustling food scene.", date: "2026-12-10", src: "치폴레 서울 개점 기사" },
   { word: "Food scene", def: "[구] 음식 문화, 외식 문화 · /fuːd siːn/ — 예: it's joining a bustling food scene.", date: "2026-12-10", src: "치폴레 서울 개점 기사" },
@@ -1290,7 +1375,7 @@ DEFAULT_VOCAB.forEach(dv => {
   }
 });
 
-let currentOpenDate = "2026-12-10";
+let currentOpenDate = "2026-12-11";
 
 function saveStorage() {
   localStorage.setItem('news_study_list', JSON.stringify(newsList));
